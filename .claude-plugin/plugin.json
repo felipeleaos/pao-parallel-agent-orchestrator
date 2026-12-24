@@ -1,0 +1,19 @@
+{
+  "name": "pao",
+  "version": "0.0.1",
+  "description": "Parallel Agent Orchestrator (PAO): Agentes em paralelo sobre uma lista de melhorias, com 3 skills do superpowers, de Jesse Vincent",
+  "author": {
+    "name": "felipeleaos"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/felipeleaos/pao-parallel-agent-orchestrator",
+  "repository": "https://github.com/felipeleaos/pao-parallel-agent-orchestrator",
+  "keywords": [
+    "multi-agent",
+    "orchestration",
+    "backlog",
+    "superpowers",
+    "developer-tools"
+  ],
+  "displayName": "Parallel Agent Orchestrator"
+}

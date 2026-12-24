@@ -1,0 +1,32 @@
+{
+  "name": "pao-parallel-agent-orchestrator",
+  "owner": {
+    "name": "felipeleaos"
+  },
+  "metadata": {
+    "description": "Plans and tracks parallel agents over a list of improvements, with debugging and testing skills from superpowers."
+  },
+  "plugins": [
+    {
+      "name": "pao",
+      "source": "./",
+      "description": "Parallel Agent Orchestrator (PAO): Agentes em paralelo sobre uma lista de melhorias, com 3 skills do superpowers, de Jesse Vincent",
+      "keywords": [
+        "multi-agent",
+        "orchestration",
+        "backlog",
+        "superpowers",
+        "developer-tools"
+      ]
+    },
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers",
+        "sha": "522986dabe61efd8bee711a6ffe30df679cf6195"
+      },
+      "description": "De terceiros: superpowers, de Jesse Vincent (MIT), direto do autor. Carrega instruções sozinho ao abrir a sessão"
+    }
+  ]
+}
